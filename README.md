@@ -2283,6 +2283,29 @@ Open Interpreter is an open-source interpreter that lets LLMs run code on your c
 
 </details>
 
+## [PageTable](https://github.com/ashinshanly/pagetable)
+OS-style virtual memory, protection rings, and demand paging for AI agents
+
+<details>
+
+ ![image](https://raw.githubusercontent.com/ashinshanly/pagetable/main/docs/assets/hero.jpg)
+
+### Category
+Memory management, Coding, Build your own
+
+### Description
+PageTable gives AI agents a local Memory Management Unit (MMU) in TypeScript (Node 22.5+) and Python (3.10+) with zero runtime dependencies.
+- Parks large tool outputs into local SQLite/FTS5 swap and keeps compact ~160-token Page Table Entry (PTE) stubs in the active prompt, locking upstream KV-caches and cutting live multi-file prompt tokens by up to 91.3%.
+- Resolves `mmu_page_fault` slices in `< 1 ms` across the local HTTP wire proxy (OpenAI, OpenRouter, Anthropic, Gemini, Ollama, including `stream: true` SSE/NDJSON), MCP `2025-03-26` server, and TypeScript/Python SDKs.
+- Isolates untrusted data with Ring 0 to Ring 3 privileges and an `NX` prompt-injection scanner, supports Copy-on-Write memory branches (`fork()` / `diff()`), and wipes derived memories across the provenance DAG with signed Ed25519 receipts (`forget()`).
+
+### Links
+- [GitHub](https://github.com/ashinshanly/pagetable)
+- [Latest Release](https://github.com/ashinshanly/pagetable/releases/latest)
+- [License: MIT](https://github.com/ashinshanly/pagetable/blob/main/LICENSE)
+
+</details>
+
 ## [Pezzo](https://www.pezzo.ai/)
 Development toolkit for prompt management & more
 
